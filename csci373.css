@@ -1,0 +1,39 @@
+/* Custom CSS for both the login and welcome pages */
+
+/* Set the height of the html and body to 100% and remove default margin */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+/* Margin with 100 pixels that surrounds the entire body of the page and sets the minimum height 
+with grass green color border */
+body {
+    margin: 100px;
+    border: 3px solid rgb(2, 185, 14);
+    min-height: 100vh;
+}
+
+/* Green border for the card component */
+.card {
+    border: 2px solid green !important;
+}
+
+/* Light green background color for the card header */
+.card-header {
+    background-color: lightgreen !important;
+}
+
+/* Padding for inputform that surrounds the input fields */ 
+.inputform {
+    padding: 5px;
+}
+
+/* Margin-top for the container that surrounds the main content of the page moves it down */
+.container {
+    margin-top: 50px;
+}
+
+
+
+
